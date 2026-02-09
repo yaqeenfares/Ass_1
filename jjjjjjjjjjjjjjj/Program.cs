@@ -12,4 +12,4 @@ else if (amount >= 300 && amount < 500)
 }
 else
     Console.WriteLine($"Final Price: {amount}");
-//Yaqeen
+
